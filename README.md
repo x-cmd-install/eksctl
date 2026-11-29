@@ -38,22 +38,22 @@ Total: **452,250** lines of code across **2138** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,220 · **Forks**: 1,507 · **Open issues**: 2,960 · **Contributors**: 350
+- **Stars**: 5,219 · **Forks**: 1,508 · **Open issues**: 2,960 · **Contributors**: 350
 
 ## Totals (cumulative)
 
-- **Releases**: 559 · **Merged PRs**: 3834 · **Open PRs**: 6 · **Closed issues**: 2874 · **Open issues**: 86 · **Commits**: 8568
+- **Releases**: 559 · **Merged PRs**: 3834 · **Open PRs**: 8 · **Closed issues**: 2874 · **Open issues**: 86 · **Commits**: 8568
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 11 | 3 | 0 | 1 | 19 |
-| last60d | 2026-09-29 | 4 | 27 | 6 | 3 | 5 | 28 |
-| 90d | 2026-08-30 | 4 | 42 | 6 | 6 | 5 | 45 |
-| last180d | 2026-06-01 | 10 | 102 | 6 | 12 | 5 | 109 |
-| 360d | 2025-12-03 | 24 | 173 | 6 | 37 | 7 | 178 |
-| last720d | 2024-12-08 | 70 | 497 | 6 | 127 | 8 | 517 |
+| 30d | 2026-10-30 | 2 | 11 | 5 | 0 | 1 | 17 |
+| last60d | 2026-09-30 | 4 | 25 | 8 | 2 | 5 | 21 |
+| 90d | 2026-08-31 | 4 | 42 | 8 | 6 | 5 | 37 |
+| last180d | 2026-06-02 | 10 | 90 | 8 | 12 | 5 | 109 |
+| 360d | 2025-12-04 | 24 | 173 | 8 | 36 | 7 | 176 |
+| last720d | 2024-12-09 | 70 | 495 | 8 | 127 | 8 | 517 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for eksctl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:28:41Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:05:41Z._
