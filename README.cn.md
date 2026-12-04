@@ -32,47 +32,47 @@ x install eksctl
 
 ## 发布
 
-- **最新版本**: `v0.232.0` (2026-11-19)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v0.233.0` (2026-12-03)
+- **最近提交**: 2026-12-03
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 5,220 · **Fork**: 1,508 · **开放 issue**: 2,960 · **贡献者**: 350
+- **Star**: 5,220 · **Fork**: 1,509 · **开放 issue**: 2,960 · **贡献者**: 351
 
 ## 累计统计
 
-- **发布数**: 559 · **已合并 PR**: 3839 · **开放 PR**: 12 · **已关闭 issue**: 2874 · **开放 issue**: 86 · **提交数**: 8573
+- **发布数**: 561 · **已合并 PR**: 3843 · **开放 PR**: 13 · **已关闭 issue**: 2874 · **开放 issue**: 86 · **提交数**: 8576
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 15 | 9 | 0 | 1 | 22 |
-| last60d | 2026-10-03 | 2 | 20 | 12 | 0 | 5 | 26 |
-| 90d | 2026-09-03 | 4 | 40 | 12 | 6 | 5 | 42 |
-| last180d | 2026-06-05 | 10 | 95 | 12 | 12 | 5 | 114 |
-| 360d | 2025-12-07 | 24 | 178 | 12 | 35 | 7 | 181 |
-| last720d | 2024-12-12 | 68 | 495 | 12 | 127 | 8 | 517 |
+| 30d | 2026-11-04 | 4 | 17 | 10 | 0 | 1 | 25 |
+| last60d | 2026-10-05 | 4 | 24 | 13 | 0 | 5 | 29 |
+| 90d | 2026-09-05 | 6 | 44 | 13 | 6 | 5 | 45 |
+| last180d | 2026-06-07 | 12 | 99 | 13 | 12 | 5 | 117 |
+| 360d | 2025-12-09 | 26 | 182 | 13 | 35 | 7 | 184 |
+| last720d | 2024-12-14 | 68 | 497 | 13 | 126 | 8 | 514 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [eksctl_checksums.txt](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_checksums.txt) | 1.1 KiB | `other` |
-| [eksctl_checksums.txt.sigstore.json](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_checksums.txt.sigstore.json) | 10.1 KiB | `other` |
-| [eksctl_Darwin_amd64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Darwin_amd64.tar.gz) | 36.5 MiB | `native/darwin/x64` |
-| [eksctl_Darwin_amd64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Darwin_amd64.tar.gz.sbom.json) | 388.3 KiB | `native/darwin/x64` |
-| [eksctl_Darwin_arm64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Darwin_arm64.tar.gz) | 33.1 MiB | `native/darwin/arm64` |
-| [eksctl_Darwin_arm64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Darwin_arm64.tar.gz.sbom.json) | 388.3 KiB | `native/darwin/arm64` |
-| [eksctl_Linux_amd64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Linux_amd64.tar.gz) | 35.6 MiB | `native/linux/x64` |
-| [eksctl_Linux_amd64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Linux_amd64.tar.gz.sbom.json) | 388.1 KiB | `native/linux/x64` |
-| [eksctl_Linux_arm64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Linux_arm64.tar.gz) | 31.2 MiB | `native/linux/arm64` |
-| [eksctl_Linux_arm64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Linux_arm64.tar.gz.sbom.json) | 388.1 KiB | `native/linux/arm64` |
-| [eksctl_Windows_amd64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Windows_amd64.zip) | 36.5 MiB | `native/win/x64` |
-| [eksctl_Windows_amd64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Windows_amd64.zip.sbom.json) | 395.2 KiB | `native/win/x64` |
-| [eksctl_Windows_arm64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Windows_arm64.zip) | 31.4 MiB | `native/win/arm64` |
-| [eksctl_Windows_arm64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Windows_arm64.zip.sbom.json) | 395.2 KiB | `native/win/arm64` |
+| [eksctl_checksums.txt](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_checksums.txt) | 1.1 KiB | `other` |
+| [eksctl_checksums.txt.sigstore.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_checksums.txt.sigstore.json) | 10.2 KiB | `other` |
+| [eksctl_Darwin_amd64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_amd64.tar.gz) | 40.1 MiB | `native/darwin/x64` |
+| [eksctl_Darwin_amd64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_amd64.tar.gz.sbom.json) | 406.6 KiB | `native/darwin/x64` |
+| [eksctl_Darwin_arm64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_arm64.tar.gz) | 36.6 MiB | `native/darwin/arm64` |
+| [eksctl_Darwin_arm64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_arm64.tar.gz.sbom.json) | 406.6 KiB | `native/darwin/arm64` |
+| [eksctl_Linux_amd64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_amd64.tar.gz) | 39.0 MiB | `native/linux/x64` |
+| [eksctl_Linux_amd64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_amd64.tar.gz.sbom.json) | 406.4 KiB | `native/linux/x64` |
+| [eksctl_Linux_arm64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_arm64.tar.gz) | 34.5 MiB | `native/linux/arm64` |
+| [eksctl_Linux_arm64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_arm64.tar.gz.sbom.json) | 406.4 KiB | `native/linux/arm64` |
+| [eksctl_Windows_amd64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_amd64.zip) | 40.1 MiB | `native/win/x64` |
+| [eksctl_Windows_amd64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_amd64.zip.sbom.json) | 413.5 KiB | `native/win/x64` |
+| [eksctl_Windows_arm64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_arm64.zip) | 34.7 MiB | `native/win/arm64` |
+| [eksctl_Windows_arm64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_arm64.zip.sbom.json) | 413.5 KiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -83,4 +83,4 @@ eksctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T22:43:32Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T03:39:54Z._
