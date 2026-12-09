@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1164,
       "digest": "sha256:bf17415adaf9abb3309f36eb9dc0320789648180882a9956201a4b6fe814ee7f",
-      "download_count": 2861,
+      "download_count": 3949,
       "created_at": "2026-12-03T23:18:46Z",
       "updated_at": "2026-12-03T23:18:46Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10411,
       "digest": "sha256:9ddbf724fda539fc89605c8463850ccbcd0ca9110daa19ec6d77fdcf45b61772",
-      "download_count": 354,
+      "download_count": 514,
       "created_at": "2026-12-03T23:18:46Z",
       "updated_at": "2026-12-03T23:18:46Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_checksums.txt.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 42008822,
       "digest": "sha256:fd33b6b79d83b82e4e35cd9a2cd2dabc639165670f38a29f9b36683925460bdf",
-      "download_count": 1945,
+      "download_count": 2525,
       "created_at": "2026-12-03T23:18:43Z",
       "updated_at": "2026-12-03T23:18:45Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 416388,
       "digest": "sha256:1937d8088c20a4b55eb285aad12d30dedba990eee8f4d2470eeeb0bd12822ff9",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-03T23:18:46Z",
       "updated_at": "2026-12-03T23:18:46Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_amd64.tar.gz.sbom.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 38372978,
       "digest": "sha256:38d346bb699ac6ce27f7dfa3c6ee579561607a398a78522ed19f9999f58e3859",
-      "download_count": 188,
+      "download_count": 226,
       "created_at": "2026-12-03T23:18:39Z",
       "updated_at": "2026-12-03T23:18:44Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 40943758,
       "digest": "sha256:0ee41167c9fd47b038ee9f35edda4cd5a653317d9580e819d8acd7ac101ef1fa",
-      "download_count": 18633,
+      "download_count": 24594,
       "created_at": "2026-12-03T23:18:39Z",
       "updated_at": "2026-12-03T23:18:42Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 416125,
       "digest": "sha256:778d463349e0865f5f167441998057dc8f16c7b6127945f532bb338fb6fa1fad",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-12-03T23:18:45Z",
       "updated_at": "2026-12-03T23:18:45Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_amd64.tar.gz.sbom.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 36164920,
       "digest": "sha256:e3e29f7f3a3669f1d36f5a40e2ff09371002dcbb18598598b346a1d9130b0ff1",
-      "download_count": 790,
+      "download_count": 1030,
       "created_at": "2026-12-03T23:18:39Z",
       "updated_at": "2026-12-03T23:18:42Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 416125,
       "digest": "sha256:76166f9457de25d5f00e8059832475828e7ea3149173c5918705d76d8cbd2bdd",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-03T23:18:43Z",
       "updated_at": "2026-12-03T23:18:43Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_arm64.tar.gz.sbom.json"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 42030706,
       "digest": "sha256:d81c3097ee0e19b93cabf21fe40d4e4e075de0a98d9adb7ad1abd20eadd152bc",
-      "download_count": 680,
+      "download_count": 850,
       "created_at": "2026-12-03T23:18:39Z",
       "updated_at": "2026-12-03T23:18:42Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_amd64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 36403707,
       "digest": "sha256:1dcd09ffe713e2e2e813d04ac51c7fa7de0c39928feba0ca587e78a4eef14a49",
-      "download_count": 67,
+      "download_count": 76,
       "created_at": "2026-12-03T23:18:43Z",
       "updated_at": "2026-12-03T23:18:45Z",
       "browser_download_url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_arm64.zip"
