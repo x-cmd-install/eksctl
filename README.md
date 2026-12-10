@@ -32,47 +32,47 @@ Total: **453,990** lines of code across **2142** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.233.0` (2026-12-03)
-- **Last commit**: 2026-12-08
+- **Latest**: `v0.234.0` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 5,219 · **Forks**: 1,510 · **Open issues**: 2,960 · **Contributors**: 352
+- **Stars**: 5,220 · **Forks**: 1,509 · **Open issues**: 2,960 · **Contributors**: 352
 
 ## Totals (cumulative)
 
-- **Releases**: 561 · **Merged PRs**: 3854 · **Open PRs**: 9 · **Closed issues**: 2879 · **Open issues**: 81 · **Commits**: 8587
+- **Releases**: 563 · **Merged PRs**: 3856 · **Open PRs**: 8 · **Closed issues**: 2880 · **Open issues**: 80 · **Commits**: 8589
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 4 | 27 | 7 | 0 | 1 | 29 |
-| last60d | 2026-10-10 | 4 | 34 | 9 | 3 | 1 | 39 |
-| 90d | 2026-09-10 | 6 | 53 | 9 | 9 | 1 | 51 |
-| last180d | 2026-06-12 | 12 | 110 | 9 | 15 | 1 | 128 |
-| 360d | 2025-12-14 | 26 | 190 | 9 | 37 | 2 | 193 |
-| last720d | 2024-12-19 | 68 | 505 | 9 | 129 | 3 | 524 |
+| 30d | 2026-11-10 | 6 | 28 | 6 | 0 | 1 | 31 |
+| last60d | 2026-10-11 | 6 | 36 | 8 | 3 | 1 | 41 |
+| 90d | 2026-09-11 | 8 | 53 | 8 | 9 | 1 | 53 |
+| last180d | 2026-06-13 | 14 | 112 | 8 | 15 | 1 | 130 |
+| 360d | 2025-12-15 | 28 | 192 | 8 | 36 | 2 | 195 |
+| last720d | 2024-12-20 | 70 | 507 | 8 | 129 | 2 | 526 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [eksctl_checksums.txt](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_checksums.txt) | 1.1 KiB | `other` |
-| [eksctl_checksums.txt.sigstore.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_checksums.txt.sigstore.json) | 10.2 KiB | `other` |
-| [eksctl_Darwin_amd64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_amd64.tar.gz) | 40.1 MiB | `native/darwin/x64` |
-| [eksctl_Darwin_amd64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_amd64.tar.gz.sbom.json) | 406.6 KiB | `native/darwin/x64` |
-| [eksctl_Darwin_arm64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_arm64.tar.gz) | 36.6 MiB | `native/darwin/arm64` |
-| [eksctl_Darwin_arm64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_arm64.tar.gz.sbom.json) | 406.6 KiB | `native/darwin/arm64` |
-| [eksctl_Linux_amd64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_amd64.tar.gz) | 39.0 MiB | `native/linux/x64` |
-| [eksctl_Linux_amd64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_amd64.tar.gz.sbom.json) | 406.4 KiB | `native/linux/x64` |
-| [eksctl_Linux_arm64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_arm64.tar.gz) | 34.5 MiB | `native/linux/arm64` |
-| [eksctl_Linux_arm64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_arm64.tar.gz.sbom.json) | 406.4 KiB | `native/linux/arm64` |
-| [eksctl_Windows_amd64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_amd64.zip) | 40.1 MiB | `native/win/x64` |
-| [eksctl_Windows_amd64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_amd64.zip.sbom.json) | 413.5 KiB | `native/win/x64` |
-| [eksctl_Windows_arm64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_arm64.zip) | 34.7 MiB | `native/win/arm64` |
-| [eksctl_Windows_arm64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_arm64.zip.sbom.json) | 413.5 KiB | `native/win/arm64` |
+| [eksctl_checksums.txt](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_checksums.txt) | 1.1 KiB | `other` |
+| [eksctl_checksums.txt.sigstore.json](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_checksums.txt.sigstore.json) | 10.1 KiB | `other` |
+| [eksctl_Darwin_amd64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Darwin_amd64.tar.gz) | 40.1 MiB | `native/darwin/x64` |
+| [eksctl_Darwin_amd64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Darwin_amd64.tar.gz.sbom.json) | 406.6 KiB | `native/darwin/x64` |
+| [eksctl_Darwin_arm64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Darwin_arm64.tar.gz) | 36.7 MiB | `native/darwin/arm64` |
+| [eksctl_Darwin_arm64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Darwin_arm64.tar.gz.sbom.json) | 406.6 KiB | `native/darwin/arm64` |
+| [eksctl_Linux_amd64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Linux_amd64.tar.gz) | 39.1 MiB | `native/linux/x64` |
+| [eksctl_Linux_amd64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Linux_amd64.tar.gz.sbom.json) | 406.4 KiB | `native/linux/x64` |
+| [eksctl_Linux_arm64.tar.gz](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Linux_arm64.tar.gz) | 34.6 MiB | `native/linux/arm64` |
+| [eksctl_Linux_arm64.tar.gz.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Linux_arm64.tar.gz.sbom.json) | 406.4 KiB | `native/linux/arm64` |
+| [eksctl_Windows_amd64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_amd64.zip) | 40.1 MiB | `native/win/x64` |
+| [eksctl_Windows_amd64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_amd64.zip.sbom.json) | 413.5 KiB | `native/win/x64` |
+| [eksctl_Windows_arm64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_arm64.zip) | 34.8 MiB | `native/win/arm64` |
+| [eksctl_Windows_arm64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_arm64.zip.sbom.json) | 413.5 KiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for eksctl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:20:06Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:09:10Z._
