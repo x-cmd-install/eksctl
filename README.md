@@ -38,7 +38,7 @@ Total: **453,990** lines of code across **2142** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,221 · **Forks**: 1,509 · **Open issues**: 2,960 · **Contributors**: 351
+- **Stars**: 5,220 · **Forks**: 1,509 · **Open issues**: 2,960 · **Contributors**: 351
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **453,990** lines of code across **2142** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 6 | 27 | 6 | 0 | 1 | 22 |
-| last60d | 2026-10-14 | 6 | 35 | 8 | 1 | 1 | 40 |
-| 90d | 2026-09-14 | 8 | 50 | 10 | 9 | 1 | 50 |
-| last180d | 2026-06-16 | 14 | 112 | 10 | 15 | 1 | 129 |
-| 360d | 2025-12-18 | 28 | 190 | 10 | 35 | 2 | 193 |
-| last720d | 2024-12-23 | 70 | 507 | 10 | 129 | 2 | 526 |
+| 30d | 2026-11-14 | 6 | 26 | 6 | 0 | 1 | 22 |
+| last60d | 2026-10-15 | 6 | 35 | 8 | 1 | 1 | 40 |
+| 90d | 2026-09-15 | 8 | 50 | 10 | 9 | 1 | 50 |
+| last180d | 2026-06-17 | 14 | 112 | 10 | 15 | 1 | 129 |
+| 360d | 2025-12-19 | 26 | 190 | 10 | 35 | 2 | 193 |
+| last720d | 2024-12-24 | 70 | 507 | 10 | 129 | 2 | 526 |
 
 ## Release assets
 
@@ -74,6 +74,18 @@ Total: **453,990** lines of code across **2142** files in the top 5 languages.
 | [eksctl_Windows_arm64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_arm64.zip) | 34.8 MiB | `native/win/arm64` |
 | [eksctl_Windows_arm64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_arm64.zip.sbom.json) | 413.5 KiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **24** distros on [repology.org](https://repology.org/project/eksctl). **5** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.231.0` | ⚠️ outdated |
+| Homebrew | `0.234.0` | ✅ latest |
+| Nix unstable | `0.233.0` | ⚠️ outdated |
+| Void | `0.234.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.233.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for eksctl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `eksctl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +95,4 @@ Install metadata for eksctl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:58:15Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:06:21Z._
