@@ -1,12 +1,38 @@
+- repo: nix_stable_24_11
+  srcname: eksctl
+  visiblename: eksctl
+  version: 0.193.0
+  origversion: null
+  status: outdated
+  summary: CLI for Amazon EKS
+  maintainers:
+    - xrelkd@github
+    - dr.elhombrechile@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: eksctl
+  binnames:
+    - eksctl
+  visiblename: eksctl
+  version: 0.217.0
+  origversion: 0.217.0-0parrot1
+  status: outdated
+  maintainers:
+    - team@parrotsec.org
+    - palinuro@parrotsec.org
+  categories:
+    - golang
 - repo: altsisyphus
   srcname: eksctl
   binnames:
     - eksctl
     - eksctl-debuginfo
   visiblename: eksctl
-  version: 0.229.0
-  origversion: 0.229.0-alt1
-  status: outdated
+  version: 0.234.0
+  origversion: 0.234.0-alt1
+  status: newest
   summary: The official CLI for Amazon EKS.
   maintainers:
     - zerospirit@altlinux.org
@@ -36,9 +62,9 @@
   srcname: sysutils/eksctl
   binname: eksctl
   visiblename: sysutils/eksctl
-  version: 0.232.0
-  origversion: 0.232.0_1
-  status: outdated
+  version: 0.234.0
+  origversion: null
+  status: newest
   summary: CLI for Amazon EKS
   maintainers:
     - danilo@freebsd.org
@@ -132,18 +158,6 @@
     - dr.elhombrechile@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: eksctl
-  visiblename: eksctl
-  version: 0.193.0
-  origversion: null
-  status: outdated
-  summary: CLI for Amazon EKS
-  maintainers:
-    - xrelkd@github
-    - dr.elhombrechile@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_25_05
   srcname: eksctl
   visiblename: eksctl
@@ -199,9 +213,9 @@
 - repo: nix_unstable
   srcname: eksctl
   visiblename: eksctl
-  version: 0.233.0
+  version: 0.234.0
   origversion: null
-  status: outdated
+  status: newest
   summary: CLI for Amazon EKS
   maintainers:
     - xrelkd@github
@@ -232,9 +246,9 @@
     - eksctl-fish-completion
     - eksctl-zsh-completion
   visiblename: eksctl
-  version: 0.233.0
-  origversion: 0.233.0-1.1
-  status: outdated
+  version: 0.234.0
+  origversion: 0.234.0-1.1
+  status: newest
   summary: The official CLI for Amazon EKS
   licenses:
     - Apache-2.0
@@ -242,20 +256,6 @@
     - Unspecified
 - repo: parrot
   subrepo: parrot/main
-  srcname: eksctl
-  binnames:
-    - eksctl
-  visiblename: eksctl
-  version: 0.217.0
-  origversion: 0.217.0-0parrot1
-  status: outdated
-  maintainers:
-    - team@parrotsec.org
-    - palinuro@parrotsec.org
-  categories:
-    - golang
-- repo: parrot
-  subrepo: parrot-updates/main
   srcname: eksctl
   binnames:
     - eksctl
