@@ -48,12 +48,12 @@ Total: **454,258** lines of code across **2129** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 4 | 21 | 13 | 0 | 1 | 22 |
-| last60d | 2026-10-28 | 6 | 33 | 14 | 0 | 2 | 41 |
-| 90d | 2026-09-28 | 8 | 50 | 15 | 7 | 2 | 51 |
-| last180d | 2026-06-30 | 12 | 105 | 15 | 14 | 2 | 127 |
-| 360d | 2026-01-01 | 26 | 184 | 15 | 35 | 3 | 194 |
-| last720d | 2025-01-06 | 70 | 504 | 15 | 126 | 3 | 527 |
+| 30d | 2026-11-28 | 4 | 21 | 11 | 0 | 1 | 14 |
+| last60d | 2026-10-29 | 6 | 33 | 14 | 0 | 2 | 40 |
+| 90d | 2026-09-29 | 8 | 50 | 15 | 7 | 2 | 43 |
+| last180d | 2026-07-01 | 12 | 104 | 15 | 14 | 2 | 124 |
+| 360d | 2026-01-02 | 26 | 184 | 15 | 35 | 3 | 193 |
+| last720d | 2025-01-07 | 70 | 503 | 15 | 126 | 3 | 527 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for eksctl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:48:07Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:46:51Z._
