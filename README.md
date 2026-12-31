@@ -14,13 +14,13 @@ x install eksctl
 
 ## Code insight
 
-Total: **454,258** lines of code across **2129** files in the top 5 languages.
+Total: **454,950** lines of code across **2129** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 344,666 | 50,421 | 50,044 | 1840 |
+| Go | 345,357 | 50,435 | 50,048 | 1840 |
 | Json | 96,399 | 0 | 5 | 117 |
-| Yaml | 10,508 | 328 | 485 | 153 |
+| Yaml | 10,509 | 328 | 485 | 153 |
 | Svg | 678 | 4 | 0 | 15 |
 | Python | 652 | 33 | 152 | 4 |
 
@@ -33,27 +33,27 @@ Total: **454,258** lines of code across **2129** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.234.0` (2026-12-09)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-31
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 5,220 · **Forks**: 1,509 · **Open issues**: 2,961 · **Contributors**: 351
+- **Stars**: 5,220 · **Forks**: 1,510 · **Open issues**: 2,961 · **Contributors**: 351
 
 ## Totals (cumulative)
 
-- **Releases**: 563 · **Merged PRs**: 3857 · **Open PRs**: 16 · **Closed issues**: 2880 · **Open issues**: 81 · **Commits**: 8590
+- **Releases**: 563 · **Merged PRs**: 3861 · **Open PRs**: 13 · **Closed issues**: 2880 · **Open issues**: 81 · **Commits**: 8594
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 4 | 21 | 12 | 0 | 1 | 14 |
-| last60d | 2026-10-31 | 6 | 33 | 15 | 0 | 2 | 40 |
-| 90d | 2026-10-01 | 8 | 41 | 16 | 4 | 2 | 43 |
-| last180d | 2026-07-03 | 10 | 104 | 16 | 13 | 2 | 124 |
-| 360d | 2026-01-04 | 26 | 184 | 16 | 35 | 3 | 193 |
-| last720d | 2025-01-09 | 68 | 494 | 16 | 126 | 3 | 520 |
+| 30d | 2026-12-01 | 4 | 18 | 8 | 0 | 1 | 18 |
+| last60d | 2026-11-01 | 6 | 36 | 12 | 0 | 2 | 44 |
+| 90d | 2026-10-02 | 8 | 42 | 13 | 4 | 2 | 47 |
+| last180d | 2026-07-04 | 10 | 108 | 13 | 13 | 2 | 128 |
+| 360d | 2026-01-05 | 26 | 186 | 13 | 35 | 3 | 197 |
+| last720d | 2025-01-10 | 68 | 489 | 13 | 125 | 3 | 513 |
 
 ## Release assets
 
@@ -74,18 +74,6 @@ Total: **454,258** lines of code across **2129** files in the top 5 languages.
 | [eksctl_Windows_arm64.zip](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_arm64.zip) | 34.8 MiB | `native/win/arm64` |
 | [eksctl_Windows_arm64.zip.sbom.json](https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_arm64.zip.sbom.json) | 413.5 KiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **24** distros on [repology.org](https://repology.org/project/eksctl). **9** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.233.0` | ⚠️ outdated |
-| Homebrew | `0.234.0` | ✅ latest |
-| Nix unstable | `0.234.0` | ✅ latest |
-| Void | `0.234.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.234.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for eksctl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `eksctl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +83,4 @@ Install metadata for eksctl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:33:46Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:36:01Z._
